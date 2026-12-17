@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T07:18:52Z",
+  "generatedAt": "2026-12-17T14:31:05Z",
   "models": [
     {
       "key": "opencode/amazon-ergo-1.0",
@@ -49,22 +49,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Open-weights agentic reasoning model for software engineering and long-running professional work"
     },
     {
@@ -116,22 +116,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Sparse mixture-of-experts reasoning model with 23B active parameters for coding and agentic workflows"
     },
     {
@@ -189,22 +189,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Reasoning model for deliberate analysis, multi-step problem solving, and tool use"
     },
     {
@@ -256,22 +256,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "A text-only reasoning model for coding and agentic workflows, with tool calling and structured JSON outputs."
     },
     {
@@ -323,22 +323,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -390,22 +390,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Claude model for creative writing, analysis, and controlled agent workflows"
     },
     {
@@ -457,22 +457,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Claude model for demanding reasoning and long-horizon agentic work"
     },
     {
@@ -524,22 +524,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Claude model for demanding reasoning and long-horizon agentic work"
     },
     {
@@ -591,22 +591,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Fast Claude model for responsive assistance, classification, and lightweight agents"
     },
     {
@@ -667,22 +667,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Fast Claude model for responsive assistance, classification, and lightweight agents"
     },
     {
@@ -734,22 +734,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Flagship Claude model for deep reasoning, coding, and long-horizon agents"
     },
     {
@@ -801,22 +801,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Flagship Claude model for deep reasoning, coding, and long-horizon agents"
     },
     {
@@ -868,22 +868,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "High-end Claude for difficult coding, planning, and slower expert reasoning"
     },
     {
@@ -935,22 +935,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Flagship Claude model for deep reasoning, coding, and long-horizon agents"
     },
     {
@@ -1002,22 +1002,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Top Claude Opus tier for the hardest reasoning, coding, and long-horizon agents"
     },
     {
@@ -1069,22 +1069,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Strongest Claude Opus model for coding, agents, and professional work"
     },
     {
@@ -1136,22 +1136,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Claude model for long-running agentic coding and knowledge work"
     },
     {
@@ -1218,22 +1218,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Balanced Claude model for coding, analysis, agent workflows, and cost control"
     },
     {
@@ -1300,22 +1300,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Balanced Claude model for coding, analysis, agent workflows, and cost control"
     },
     {
@@ -1367,22 +1367,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Balanced Claude model for coding, analysis, agent workflows, and cost control"
     },
     {
@@ -1434,22 +1434,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Everyday Claude agent model for coding, planning, browsing, and general work"
     },
     {
@@ -1501,22 +1501,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Fast Claude model for everyday coding, agents, and knowledge work"
     },
     {
@@ -1571,22 +1571,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Stealth reasoning model with text, image, video and PDF input and tool use"
     },
     {
@@ -1635,22 +1635,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Official DeepSeek V4 Flash release with enhanced agentic capabilities and integrated DSpark speculative decoding"
     },
     {
@@ -1702,22 +1702,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Official DeepSeek V4 Flash release with enhanced agentic capabilities and integrated DSpark speculative decoding"
     },
     {
@@ -1767,22 +1767,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Experimental multimodal DeepSeek V4 Flash model for image understanding, coding, and agentic work"
     },
     {
@@ -1831,22 +1831,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Open MoE flagship with million-token context for coding and long agent runs"
     },
     {
@@ -1896,22 +1896,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building"
     },
     {
@@ -1961,22 +1961,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building"
     },
     {
@@ -2032,22 +2032,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building"
     },
     {
@@ -2097,22 +2097,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building"
     },
     {
@@ -2164,22 +2164,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Free-tier preview reasoning model with text and image input and tool use"
     },
     {
@@ -2231,22 +2231,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Free-tier preview reasoning model with text and image input and tool use"
     },
     {
@@ -2298,22 +2298,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Open-weight mixture-of-experts model with about 2.5B active parameters for local coding agents"
     },
     {
@@ -2369,22 +2369,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Recursive's mixture-of-experts coding model, tuned for harness support and tool calling, free for a limited time"
     },
     {
@@ -2437,22 +2437,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Fast Gemini model balancing multimodal reasoning, tool use, and cost"
     },
     {
@@ -2518,22 +2518,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -2599,22 +2599,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Advanced Gemini model for complex reasoning, coding, and multimodal analysis"
     },
     {
@@ -2667,22 +2667,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Fast Gemini model balancing multimodal reasoning, tool use, and cost"
     },
     {
@@ -2735,22 +2735,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Fast Gemini model balancing multimodal reasoning, tool use, and cost"
     },
     {
@@ -2803,22 +2803,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Fast Gemini model balancing multimodal reasoning, tool use, and cost"
     },
     {
@@ -2871,22 +2871,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "High-efficiency Gemini model for agentic workflows, coding, and multimodal reasoning"
     },
     {
@@ -2939,22 +2939,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Google's most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows"
     },
     {
@@ -3007,22 +3007,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Google's flagship reasoning model for complex software engineering, deep math and science, and long-horizon autonomous agents"
     },
     {
@@ -3075,22 +3075,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Google's most capable reasoning model for complex software engineering, deep math and science, high factual accuracy, and long-horizon autonomous agents"
     },
     {
@@ -3143,22 +3143,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Google's Gemini 4 model for everyday coding and agentic workflows, with four thinking levels and a 1M-token context window"
     },
     {
@@ -3211,22 +3211,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Google's Gemini 4 model for fast, frontier-level coding, knowledge work and science workflows, with four thinking levels and a 1M-token context window"
     },
     {
@@ -3275,22 +3275,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -3339,22 +3339,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -3406,22 +3406,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -3470,22 +3470,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Flagship GLM model for hybrid reasoning, coding, and agentic engineering"
     },
     {
@@ -3537,22 +3537,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -3601,22 +3601,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Flagship GLM model for hybrid reasoning, coding, and agentic engineering"
     },
     {
@@ -3665,22 +3665,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Open flagship GLM for long-horizon coding agents and million-token context work"
     },
     {
@@ -3729,22 +3729,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery"
     },
     {
@@ -3795,22 +3795,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks"
     },
     {
@@ -3864,22 +3864,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks"
     },
     {
@@ -3930,22 +3930,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks"
     },
     {
@@ -3996,22 +3996,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Coding-optimized GPT model for repository edits, reviews, and agentic software work"
     },
     {
@@ -4062,22 +4062,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Compact GPT model for low-latency assistance and high-volume workloads"
     },
     {
@@ -4128,22 +4128,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks"
     },
     {
@@ -4194,22 +4194,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Coding-optimized GPT model for repository edits, reviews, and agentic software work"
     },
     {
@@ -4260,22 +4260,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Coding-optimized GPT model for repository edits, reviews, and agentic software work"
     },
     {
@@ -4326,22 +4326,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Coding-optimized GPT model for repository edits, reviews, and agentic software work"
     },
     {
@@ -4392,22 +4392,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks"
     },
     {
@@ -4459,22 +4459,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Coding-optimized GPT model for repository edits, reviews, and agentic software work"
     },
     {
@@ -4526,22 +4526,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Coding-optimized GPT model for repository edits, reviews, and agentic software work"
     },
     {
@@ -4591,22 +4591,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Coding-optimized GPT model for repository edits, reviews, and agentic software work"
     },
     {
@@ -4671,22 +4671,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Agent-ready GPT for coding and computer-use workflows at a lower cost"
     },
     {
@@ -4738,22 +4738,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Compact GPT model for low-latency assistance and high-volume workloads"
     },
     {
@@ -4805,22 +4805,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Compact GPT model for low-latency assistance and high-volume workloads"
     },
     {
@@ -4872,22 +4872,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Frontier GPT model for professional reasoning, coding, and multimodal work"
     },
     {
@@ -4952,22 +4952,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Default frontier GPT for coding, computer use, research, and knowledge work"
     },
     {
@@ -5019,22 +5019,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Frontier GPT model for professional reasoning, coding, and multimodal work"
     },
     {
@@ -5102,22 +5102,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Cost-efficient GPT-5.6 model for fast, high-volume workloads"
     },
     {
@@ -5185,22 +5185,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Frontier GPT-5.6 model for complex professional work, coding, and agentic workflows"
     },
     {
@@ -5268,22 +5268,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Balanced GPT-5.6 model for capable, cost-efficient everyday work"
     },
     {
@@ -5351,22 +5351,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "GPT-6 Astra is OpenAI's most capable model for complex reasoning, coding, computer use, research, and document creation."
     },
     {
@@ -5434,22 +5434,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "OpenAI's most efficient model for focused, high-volume tasks"
     },
     {
@@ -5517,22 +5517,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "OpenAI model for complex coding and agentic workflows"
     },
     {
@@ -5600,22 +5600,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Near-Astra performance for complex coding, computer use, and professional work at a lower cost."
     },
     {
@@ -5683,22 +5683,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "A frontier reasoning model for coding, computer use, and professional work such as slides, spreadsheets, and documents."
     },
     {
@@ -5766,22 +5766,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "An efficient reasoning model for everyday work, multistep agentic workflows, and coding."
     },
     {
@@ -5850,22 +5850,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding."
     },
     {
@@ -5928,22 +5928,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "xAI's Grok model for chat, coding, agentic tools, and lower hallucination risk"
     },
     {
@@ -6006,22 +6006,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "xAI's frontier model for long-running agents, coding, knowledge work, and visual projects"
     },
     {
@@ -6084,22 +6084,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "xAI's frontier model for long-running agents, coding, knowledge work, and visual projects"
     },
     {
@@ -6150,22 +6150,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Fast Grok coding model tuned for agentic engineering and iterative edits"
     },
     {
@@ -6218,22 +6218,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -6285,22 +6285,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Tencent Hy reasoning model for coding, instruction following, and agent tasks"
     },
     {
@@ -6352,22 +6352,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -6424,22 +6424,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Tencent's lower-cost Hy4 tier for everyday agent and productivity tasks, with image understanding and a 1M-token context window."
     },
     {
@@ -6495,22 +6495,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Stealth model, free for a limited time"
     },
     {
@@ -6564,22 +6564,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Inkling 2 Small, free for a limited time"
     },
     {
@@ -6628,22 +6628,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -6692,22 +6692,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -6758,22 +6758,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Kimi multimodal agent model for visual understanding, coding, and planning"
     },
     {
@@ -6827,22 +6827,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -6893,22 +6893,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Kimi multimodal agent model for visual understanding, coding, and planning"
     },
     {
@@ -6960,22 +6960,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Multimodal Kimi model with 1M context and always-on thinking for long-horizon agent work"
     },
     {
@@ -7027,22 +7027,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research"
     },
     {
@@ -7094,22 +7094,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Agentic coding model from Poolside in the XS size class for local deployment"
     },
     {
@@ -7160,22 +7160,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -7227,22 +7227,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Finance-enhanced model for financial research, multi-step investment workflows, and long-horizon planning and execution"
     },
     {
@@ -7294,22 +7294,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Efficient model for low-latency assistance, extraction, and routine automation"
     },
     {
@@ -7360,22 +7360,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Compact MoE model for responsive agents, instruction following, and multi-turn conversations"
     },
     {
@@ -7427,22 +7427,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Efficient model for low-latency assistance, extraction, and routine automation"
     },
     {
@@ -7494,22 +7494,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Best in class local model"
     },
     {
@@ -7561,22 +7561,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Meituan LongCat-2.0, a reasoning model with tool calling and a 1M-token context window"
     },
     {
@@ -7629,22 +7629,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Meituan's multimodal reasoning model for long-horizon coding and agent tasks, with visual understanding and a 1M-token context window"
     },
     {
@@ -7697,22 +7697,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Meituan's multimodal reasoning model for coding and agent tasks, with image understanding and a 1M-token context window"
     },
     {
@@ -7764,22 +7764,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -7834,22 +7834,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -7901,22 +7901,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -7971,22 +7971,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "MiMo omni model for text, image, video, audio, and agents"
     },
     {
@@ -8043,22 +8043,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "MiMo Flash model for multimodal coding agents and long-context automation"
     },
     {
@@ -8107,22 +8107,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -8174,22 +8174,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -8238,22 +8238,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "MiniMax model for chat, coding, office work, and agentic tasks"
     },
     {
@@ -8305,22 +8305,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -8369,22 +8369,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "MiniMax model for chat, coding, office work, and agentic tasks"
     },
     {
@@ -8435,22 +8435,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "MiniMax multimodal model for long-context coding, perception, and agent planning"
     },
     {
@@ -8504,22 +8504,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -8573,22 +8573,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Frontier multimodal coding model with 1M context window and tunable thinking depth"
     },
     {
@@ -8638,22 +8638,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Mistral's 1T-parameter multimodal MoE for reasoning, coding, and agentic work"
     },
     {
@@ -8721,22 +8721,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Reasoning model from Meta with text, image, video and PDF input and tool use"
     },
     {
@@ -8793,22 +8793,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Muse Ember 1.1 is Meta's efficient reasoning model for agent work, free for a limited time"
     },
     {
@@ -8861,22 +8861,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Muse Spark 1.2 is a coding-focused update to Muse Spark 1.1 with improvements in code generation, complex debugging, codebase understanding, and end-to-end developer workflows."
     },
     {
@@ -8932,22 +8932,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Muse Spark 1.2 is a coding-focused update to Muse Spark 1.1 with improvements in code generation, complex debugging, codebase understanding, and end-to-end developer workflows."
     },
     {
@@ -9000,22 +9000,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Muse Spark 1.3 is a multimodal reasoning model from Meta for long-running agentic, multi-agent, and coding workflows. It improves long-horizon agent collaboration, instruction following, and coding efficiency relative to Muse Spark 1.2."
     },
     {
@@ -9071,22 +9071,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Muse Spark 1.3 is a multimodal reasoning model from Meta for coding and agentic workflows."
     },
     {
@@ -9139,22 +9139,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Muse Wonder is a frontier multimodal reasoning model from Meta for personal and professional agents, long-horizon coding, and computer use. It combines Active Memory, which carries relevant context across conversations, with Active Focus, which keeps it working through blockers toward a goal."
     },
     {
@@ -9206,22 +9206,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Nemotron middle tier for collaborative agents and high-volume reasoning workloads"
     },
     {
@@ -9273,22 +9273,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Largest Nemotron 3 model for maximum open-weight reasoning and agent accuracy"
     },
     {
@@ -9343,22 +9343,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Fast NVIDIA Nemotron MoE for reliable agentic tasks across enterprise workloads"
     },
     {
@@ -9415,22 +9415,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "NVIDIA vision-language reasoning model for text, image, and video understanding and agentic tool use"
     },
     {
@@ -9481,22 +9481,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Cohere coding model for practical software engineering and agentic edits"
     },
     {
@@ -9549,22 +9549,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Stealth reasoning model with text and image input and tool use"
     },
     {
@@ -9612,22 +9612,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -9679,22 +9679,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Multimodal reasoning model for visual analysis, planning, and tool use"
     },
     {
@@ -9746,22 +9746,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Multimodal reasoning model for visual analysis, planning, and tool use"
     },
     {
@@ -9815,22 +9815,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -9882,22 +9882,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks"
     },
     {
@@ -9948,22 +9948,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "2.4-trillion-parameter MoE flagship for coding, professional work, multimodal understanding, and long-horizon agentic workflows"
     },
     {
@@ -10016,22 +10016,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Qwen omni model for text, vision, audio, and multimodal agent tasks"
     },
     {
@@ -10086,22 +10086,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Flagship multimodal model for coding, office productivity, frontend design, and complex agentic tasks"
     },
     {
@@ -10152,22 +10152,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -10219,22 +10219,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Stealth reasoning model, free for a limited time"
     },
     {
@@ -10290,22 +10290,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Anonymous preview reasoning model for coding, agentic tasks, tool use, and multimodal input"
     },
     {
@@ -10360,22 +10360,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "StepFun's next-generation flagship base model for coding and professional knowledge work, with native text, image, and video input and a 1M-token context window"
     },
     {
@@ -10430,22 +10430,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input"
     },
     {
@@ -10501,22 +10501,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Stealth reasoning model, free for a limited time"
     },
     {
@@ -10572,22 +10572,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Stealth reasoning model, free for a limited time"
     },
     {
@@ -10638,22 +10638,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Legacy model retained for compatibility with older integrations"
     },
     {
@@ -10707,22 +10707,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Stealth reasoning model for coding, agentic tasks, and tool use"
     },
     {
@@ -10774,22 +10774,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Sparse mixture-of-experts reasoning model with 23B active parameters for coding and agentic workflows"
     },
     {
@@ -10841,22 +10841,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Sparse mixture-of-experts reasoning model with 23B active parameters for coding and agentic workflows"
     },
     {
@@ -10908,22 +10908,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "A text-only reasoning model for coding and agentic workflows, with tool calling and structured JSON outputs."
     },
     {
@@ -10988,22 +10988,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Fast Claude model for responsive assistance, classification, and lightweight agents"
     },
     {
@@ -11058,22 +11058,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Stealth reasoning model with text, image, video and PDF input and tool use"
     },
     {
@@ -11126,22 +11126,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Flagship DeepSeek model for coding, reasoning, and agentic work"
     },
     {
@@ -11195,22 +11195,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building"
     },
     {
@@ -11265,22 +11265,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building"
     },
     {
@@ -11337,22 +11337,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Google's flagship reasoning model for complex software engineering, deep math and science, and long-horizon autonomous agents"
     },
     {
@@ -11410,22 +11410,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Google's flagship reasoning model for complex software engineering, deep math and science, and long-horizon autonomous agents"
     },
     {
@@ -11479,22 +11479,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Open flagship GLM for long-horizon coding agents and million-token context work"
     },
     {
@@ -11547,22 +11547,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery"
     },
     {
@@ -11617,22 +11617,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks"
     },
     {
@@ -11687,22 +11687,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery"
     },
     {
@@ -11774,22 +11774,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Cost-efficient GPT-5.6 model for fast, high-volume workloads"
     },
     {
@@ -11861,22 +11861,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "OpenAI's most efficient model for focused, high-volume tasks"
     },
     {
@@ -11943,22 +11943,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "xAI's frontier model for long-running agents, coding, knowledge work, and visual projects"
     },
     {
@@ -12013,22 +12013,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Stealth reasoning model, free for a limited time"
     },
     {
@@ -12083,22 +12083,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Tencent Hy reasoning model for coding, instruction following, and agent tasks"
     },
     {
@@ -12153,22 +12153,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "A next-generation multimodal productivity model with significantly enhanced Agent and complex task execution capabilities."
     },
     {
@@ -12223,22 +12223,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Tencent's lower-cost Hy4 tier for everyday agent and productivity tasks, with image understanding and a 1M-token context window."
     },
     {
@@ -12293,22 +12293,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "A next-generation productivity model with significantly enhanced Agent and complex task execution capabilities."
     },
     {
@@ -12360,22 +12360,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Stealth model, free for a limited time"
     },
     {
@@ -12431,22 +12431,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Multimodal Kimi model with 1M context and always-on thinking for long-horizon agent work"
     },
     {
@@ -12502,22 +12502,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research"
     },
     {
@@ -12571,22 +12571,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Meituan LongCat-2.0, a reasoning model with tool calling and a 1M-token context window"
     },
     {
@@ -12641,22 +12641,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Meituan's multimodal reasoning model for long-horizon coding and agent tasks, with visual understanding and a 1M-token context window"
     },
     {
@@ -12709,22 +12709,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Meituan's multimodal reasoning model for long-horizon coding and agent tasks, with visual understanding and a 1M-token context window"
     },
     {
@@ -12777,22 +12777,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Meituan's multimodal reasoning model for coding and agent tasks, with image understanding and a 1M-token context window"
     },
     {
@@ -12849,22 +12849,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "MiMo omni model for text, image, video, audio, and agents"
     },
     {
@@ -12918,22 +12918,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "MiMo pro model for strong multimodal reasoning and agent execution"
     },
     {
@@ -12989,22 +12989,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "MiMo Flash model for multimodal coding agents and long-context automation"
     },
     {
@@ -13060,22 +13060,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Stronger MiMo Pro tier for multimodal reasoning and coding-agent execution"
     },
     {
@@ -13130,22 +13130,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "MiniMax model for chat, coding, office work, and agentic tasks"
     },
     {
@@ -13213,22 +13213,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "MiniMax multimodal coding model for long-context reasoning and agent tasks"
     },
     {
@@ -13283,22 +13283,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Frontier multimodal coding model with 1M context window and tunable thinking depth"
     },
     {
@@ -13352,22 +13352,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Frontier multimodal coding model with 1M context window and tunable thinking depth"
     },
     {
@@ -13422,22 +13422,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "MiniMax flagship natively multimodal model for long-horizon coding and agentic tasks"
     },
     {
@@ -13493,22 +13493,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Muse Ember 1.1 is Meta's efficient reasoning model for high-volume agent work: tool calls, coding subtasks, routing, extraction, and document and image understanding. It improves agentic task completion over Muse Ember 1.0."
     },
     {
@@ -13564,22 +13564,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Muse Ember 1.1 is Meta's efficient reasoning model for agent work, free for a limited time"
     },
     {
@@ -13637,22 +13637,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Muse Spark 1.2 is a coding-focused update to Muse Spark 1.1 with improvements in code generation, complex debugging, codebase understanding, and end-to-end developer workflows."
     },
     {
@@ -13710,22 +13710,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Muse Spark 1.3 is a multimodal reasoning model from Meta for coding and agentic workflows."
     },
     {
@@ -13796,22 +13796,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Multimodal reasoning model for visual analysis, planning, and tool use"
     },
     {
@@ -13867,22 +13867,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks"
     },
     {
@@ -13938,22 +13938,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "2.4-trillion-parameter multimodal flagship for coding, professional work, and long-horizon agentic workflows"
     },
     {
@@ -14009,22 +14009,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Flagship multimodal model for coding, office productivity, frontend design, and complex agentic tasks"
     },
     {
@@ -14082,22 +14082,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Anonymous preview reasoning model for coding, agentic tasks, tool use, and multimodal input"
     },
     {
@@ -14153,22 +14153,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "StepFun's flagship model for agentic work, coding and professional tasks, with native text, image and video input and a 1M-token context window"
     },
     {
@@ -14225,22 +14225,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "StepFun's next-generation flagship base model for coding and professional knowledge work, with native text, image, and video input and a 1M-token context window"
     },
     {
@@ -14295,22 +14295,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "StepFun's next-generation flagship base model for coding and professional knowledge work, with native text, image, and video input and a 1M-token context window"
     },
     {
@@ -14364,22 +14364,22 @@
         {
           "id": "models.dev",
           "url": "https://models.dev/api.json",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode.models",
           "url": "https://opencode.ai/inference/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         },
         {
           "id": "opencode-go.models",
           "url": "https://opencode.ai/inference/go/v1/models",
-          "fetchedAt": "2026-12-17T07:18:52Z"
+          "fetchedAt": "2026-12-17T14:31:05Z"
         }
       ],
       "conflicts": [],
       "firstSeen": "2026-12-17T06:53:08Z",
-      "lastSeen": "2026-12-17T07:18:52Z",
+      "lastSeen": "2026-12-17T14:31:05Z",
       "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input"
     }
   ],
@@ -14389,7 +14389,7 @@
       "url": "https://models.dev/api.json",
       "ok": true,
       "status": "ok",
-      "fetchedAt": "2026-12-17T07:18:52Z",
+      "fetchedAt": "2026-12-17T14:31:05Z",
       "required": true
     },
     {
@@ -14397,7 +14397,7 @@
       "url": "https://opencode.ai/inference/v1/models",
       "ok": true,
       "status": "ok",
-      "fetchedAt": "2026-12-17T07:18:52Z",
+      "fetchedAt": "2026-12-17T14:31:05Z",
       "required": true
     },
     {
@@ -14405,7 +14405,7 @@
       "url": "https://opencode.ai/inference/go/v1/models",
       "ok": true,
       "status": "ok",
-      "fetchedAt": "2026-12-17T07:18:52Z",
+      "fetchedAt": "2026-12-17T14:31:05Z",
       "required": true
     },
     {
@@ -14413,7 +14413,7 @@
       "url": "https://opencode.ai/docs/console/models/",
       "ok": true,
       "status": "ok",
-      "fetchedAt": "2026-12-17T07:18:52Z",
+      "fetchedAt": "2026-12-17T14:31:05Z",
       "required": true
     },
     {
@@ -14421,7 +14421,7 @@
       "url": "https://opencode.ai/docs/console/go/",
       "ok": true,
       "status": "ok",
-      "fetchedAt": "2026-12-17T07:18:52Z",
+      "fetchedAt": "2026-12-17T14:31:05Z",
       "required": false
     }
   ]
