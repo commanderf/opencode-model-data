@@ -1,0 +1,2 @@
+{"id":"deprecated:opencode/tidepool-alpha-free:2026-12-18","type":"deprecated","at":"2026-12-18T18:12:16Z","modelKey":"opencode/tidepool-alpha-free","summary":"Tidepool Alpha Free is now deprecated.","data":{"from":"unlisted","to":"deprecated"},"notify":true}
+{"id":"free_ended:opencode/tidepool-alpha-free:2026-12-18","type":"free_ended","at":"2026-12-18T18:12:16Z","modelKey":"opencode/tidepool-alpha-free","summary":"Tidepool Alpha Free is no longer free (deprecated).","data":{"from":"limited-time","to":"limited-time","availability":"deprecated"},"notify":true}
