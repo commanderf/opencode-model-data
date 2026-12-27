@@ -68,4 +68,4 @@ the last snapshot stays untouched.
 
 ## License
 
-[MIT + No Capture License (MITNC-1.1)](LICENSE) — source-available, not OSI Open Source (NC means *No Capture*, not NonCommercial).
+[MIT + No Capture License (MITNC-1.1)](LICENSE) — source-available, not OSI Open Source (NC means *No Capture*, not NonCommercial). MIT-style rights for everyone except parties that train on publicly available works and then asymmetrically restrict public research or VIP-gate frontier AI access; in place since 2026-12-27 (previously MIT).

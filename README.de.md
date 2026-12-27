@@ -68,4 +68,4 @@ und der letzte Stand bleibt unverändert.
 
 ## Lizenz
 
-[MIT + No Capture License (MITNC-1.1)](LICENSE) – source-available, kein OSI-Open-Source (NC bedeutet *No Capture*, nicht NonCommercial).
+[MIT + No Capture License (MITNC-1.1)](LICENSE) – source-available, kein OSI-Open-Source (NC bedeutet *No Capture*, nicht NonCommercial). MIT-Rechte für alle außer Parteien, die auf öffentlich verfügbaren Werken trainieren und zugleich öffentliche Forschung asymmetrisch einschränken oder Frontier-KI per VIP-Gate verknappen; seit 27.12.2026 (vorher MIT).
