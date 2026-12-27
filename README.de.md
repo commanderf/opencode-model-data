@@ -65,3 +65,7 @@ und der letzte Stand bleibt unverändert.
 
 - [models.dev](https://models.dev) (Datenbasis für Katalog und Preise)
 - [OpenCode Docs](https://opencode.ai/docs/console/models/) und OpenCode-Endpunkte
+
+## Lizenz
+
+[MIT + No Capture License (MITNC-1.1)](LICENSE) – source-available, kein OSI-Open-Source (NC bedeutet *No Capture*, nicht NonCommercial).

@@ -65,3 +65,7 @@ the last snapshot stays untouched.
 
 - [models.dev](https://models.dev) (catalog and price base data)
 - [OpenCode Docs](https://opencode.ai/docs/console/models/) and OpenCode endpoints
+
+## License
+
+[MIT + No Capture License (MITNC-1.1)](LICENSE) — source-available, not OSI Open Source (NC means *No Capture*, not NonCommercial).
